@@ -1,6 +1,6 @@
 For iteration one of our project we distributed the points for each person (ten in total) as followed for the features we implemented:
 
-Feature: Login and Out <br>
+Feature: Login <br>
 Team Member: Adam McCallum <br>
 Points: 4
 
