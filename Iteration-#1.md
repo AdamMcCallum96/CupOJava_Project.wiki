@@ -8,7 +8,7 @@ Feature: Account Management <br>
 Team Member: Heena Kashyap <br>
 Points: 6
 
-# Use Cases
+# Use Case #1
 **Use case:**		Login <br>
 **Primary actor:** 	Transit User  <br>
 **Actor goal:**		The goal of the actor is to log into their account. <br>
@@ -26,6 +26,7 @@ Points: 6
 **Frequency of user:** 	Daily <br>
 **Channel to actor:**	Login page
 
+# Use Case #2
 **Use case:**		Register <br>
 **Primary actor:** 	Transit User <br>
 **Actor goal:**		Create a new account with valid information. <br>
