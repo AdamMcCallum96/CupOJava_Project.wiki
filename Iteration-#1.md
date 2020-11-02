@@ -13,14 +13,17 @@ Use case:		Login <br>
 Primary actor: 	Transit User  <br>
 Actor goal:		The goal of the actor is to log into their account. <br>
 Preconditions:	Transit User has registered <br>
+
 Scenario:
  1.	Transit User accesses the login page. <br>
  2.	Transit User enters username and password. <br>
  3.	Transit User clicks the login button. <br>
+
 Extensions:
-2a.     An incorrect username or password was entered.
-2a1.    he system displays a message indicating a wrong username or password so that the user can retry logging in.
-Frequency of user: 	Daily
+2a.     An incorrect username or password was entered. <br>
+2a1.    he system displays a message indicating a wrong username or password so that the user can retry logging in. <br>
+
+Frequency of user: 	Daily <br>
 Channel to actor:	Login page
 
 
