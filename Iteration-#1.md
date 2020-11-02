@@ -1,12 +1,12 @@
 For iteration one of our project we distributed the points for each person (ten in total) as followed for the features we implemented:
 
-Feature: Login <br>
-Team Member: Adam McCallum <br>
-Points: 4
+**Feature:** Login <br>
+**Team Member:** Adam McCallum <br>
+**Points:** 4
 
-Feature: Account Management <br>
-Team Member: Heena Kashyap <br>
-Points: 6
+**Feature:** Account Management <br>
+**Team Member:** Heena Kashyap <br>
+**Points:** 6
 
 # Use Case #1
 **Use case:**		Login <br>
