@@ -9,7 +9,7 @@ Team Member: Heena Kashyap <br>
 Points: 6
 
 # Use Cases
-Use case:	 	Login <br>
+Use case:		Login <br>
 Primary actor: 	Transit User  <br>
 Actor goal:		The goal of the actor is to log into their account. <br>
 Preconditions:	Transit User has registered <br>
