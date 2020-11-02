@@ -28,7 +28,7 @@ Points: 6
 
 **Use case:**		Register <br>
 **Primary actor:** 	Transit User <br>
-**Actor goal: **		Create a new account with valid information. <br>
+**Actor goal:**		Create a new account with valid information. <br>
 **Preconditions:**	None
 
 **Scenario:** <br>
