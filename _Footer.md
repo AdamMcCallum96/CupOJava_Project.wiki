@@ -1,4 +1,4 @@
-For iteration one of our project we distributed the points for each person (ten in total) as followed for the features we implemented:
+For iteration#2 of our project we distributed the points for each person (ten in total) as followed for the features we implemented:
 
 Feature: Transit Schedule
 Team Member: Heena Kashyap
