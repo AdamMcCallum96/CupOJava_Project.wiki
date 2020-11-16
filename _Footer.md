@@ -2,11 +2,11 @@
 
  Feature: Transit Schedule
  Team Member: Heena Kashyap
- Points: 5
+ Points: 7
 
  Feature: Filter routes
  Team Member: Adam McCallum
- Points: 5
+ Points: 3
 
  **Use Case #1**
 
